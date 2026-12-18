@@ -44,10 +44,9 @@ The dashboard uses the cleaned Sample Superstore dataset to analyse business per
 ## Dashboard Screenshots
 
 ### Page 1: Dashboard Overview
-![Dashboard Overview](screenshots/Dashboard_Overview.png)
+<img width="1162" height="652" alt="Screenshot 2026-12-18 205908" src="https://github.com/user-attachments/assets/7a1563c1-1b72-4b7e-81aa-601e69ba4acb" />
 
 ### Page 2: Business Insights
-![Business Insights](screenshots/Business_Insights.png)
 
 ## Project File
 The complete interactive Power BI dashboard is available in the `.pbix` file included in this repository.
